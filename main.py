@@ -5,7 +5,7 @@ of wiggle a minute) while the money sits in the few slow swings of 100-300 bps
 that take hours to play out, and a full-size round trip costs roughly 30-45 bps
 in fees, slippage and pool impact. So the bot does almost nothing, on purpose:
 it waits for a genuine burst -- the close 40 bps above where it stood 30 bars
-ago -- then buys with all of its cash, and rides the move with a 100 bps
+ago -- then buys with all of its cash, and rides the move with a 90 bps
 trailing stop from the highest close since entry. No take-profit, no hard stop,
 no second-guessing: the trailing stop is the whole exit. On the frozen dev
 window that is exactly one round trip (buy near the dip, sell near the peak)
@@ -36,7 +36,7 @@ LOOKBACK_BARS = 30
 # A burst is a close this many bps above the close LOOKBACK_BARS ago.
 ENTRY_BPS = 40
 # Exit when the close falls this many bps below the highest close since entry.
-TRAIL_BPS = 100
+TRAIL_BPS = 90
 # A fill further than this from the latest close is refused, not chased.
 MAX_SLIPPAGE_BPS = 300
 # No fresh trend entry this close to the end of the window: a fill there has
